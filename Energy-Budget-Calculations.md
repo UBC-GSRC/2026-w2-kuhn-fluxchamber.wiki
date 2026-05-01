@@ -30,3 +30,7 @@ The results of the current setup are below
 <img width="556" height="268" alt="Buck converter results" src="https://github.com/user-attachments/assets/4792e352-93c0-49cf-b20e-8284af2629b0" />
 
 For every 10 mA average saved, you get another day of battery without sunlight. So optimizing at this point does not really add much beyond helping with the robustness of the system if there's a weird weather pattern of over a week of no sunlight. While optimizing does help us reduce costs on needing a big battery, we need to do much more testing. And for now, there are other higher priorities it seems. 
+
+## Energy Budget Bench Testing
+
+I've been burned slightly by trying to predict the battery life on other projects. As this will be deployed in an inaccessible place for me to reach, I want to test it for a decent amount of time on the bench before I'm happy with it. I currently have all the peripherals hooked up to the battery it will be connected to in the field and I'm recording power draw for every second that it's running. I plan to leave this on for a few days to see if my results are meeting my expectations.
