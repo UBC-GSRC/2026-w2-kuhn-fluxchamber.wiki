@@ -10,3 +10,23 @@ Switching regulators such as a buck converter are known to be more efficient at 
 Getting efficient low power buck converters are not really possible off the shelf as modules and we are already running a bit late on terms of putting in new PCB orders and doing revisions. This got me thinking that if we are just doing one measurement an hour, the less efficient linear regulators might be better as the system will be sleeping 80% of the time or something like that. 
 
 I prepared a test which had the arduino hold an LED high for 10 seconds, then sleep for 10 seconds. I recorded the current draw of a few of these cycles using an INA228 module. As expected, the sleeping current was significantly less on the LDO than the buck converter but the efficiency while running was much higher on the buck converter. Ideally we have a mix of these but I'm not sure we can get everything by the time we need it. 
+
+## Prioritizing Reliable Deployment for July
+
+Instead of trying to minimize all the power draw, it's much cheaper when you consider engineering time to just buy a bigger solar panel... So instead of fretting too hard, I recorded some data on the current setup and used some rough calculations to see how effective the power savings might be. 
+
+- I recorded a full cycle required to get one piece of data which can be summarized as 
+    1. Vent opening (10s)
+    2. Fan only (30s)
+    3. Vent closing (10s)
+    4. Sensor reading (300s)
+    5. Sleep (3250s)
+
+> [!NOTE]
+> The sum of the time in each state is an hour.
+
+The results of the current setup are below 
+
+<img width="556" height="268" alt="Buck converter results" src="https://github.com/user-attachments/assets/4792e352-93c0-49cf-b20e-8284af2629b0" />
+
+For every 10 mA average saved, you get another day of battery without sunlight. So optimizing at this point does not really add much beyond helping with the robustness of the system if there's a weird weather pattern of over a week of no sunlight. While optimizing does help us reduce costs on needing a big battery, we need to do much more testing. And for now, there are other higher priorities it seems. 
