@@ -33,4 +33,9 @@ For every 10 mA average saved, you get another day of battery without sunlight. 
 
 ## Energy Budget Bench Testing
 
-I've been burned slightly by trying to predict the battery life on other projects. As this will be deployed in an inaccessible place for me to reach, I want to test it for a decent amount of time on the bench before I'm happy with it. I currently have all the peripherals hooked up to the battery it will be connected to in the field and I'm recording power draw for every second that it's running. I plan to leave this on for a few days to see if my results are meeting my expectations.
+I've been burned slightly by trying to predict the battery life on other projects. As this will be deployed in an inaccessible place for me to reach, I want to test it for a decent amount of time on the bench before I'm happy with it. I currently have all the peripherals hooked up to the battery it will be connected to in the field and I'm recording power draw for every second that it's running. I plan to leave this on for a few days to see if my results are meeting my expectations. 
+
+> [!NOTE]
+> The timing of each of the states in the firmware is different but it won't be hard to convert. This is ideal as we can get more cycles than we would in the field.
+
+<img width="600" alt="Bench Test Setup" src="https://github.com/user-attachments/assets/00d4bffd-f713-4883-b28e-ca1792c51b38" />
