@@ -6,6 +6,12 @@ We wanted to compare how well the acrylic chamber held CO2 compared to the bucke
 
 We put water in a container and inserted the chambers into the water to seal the bottom. Two bricks were used to lift the base slightly off the bottom of the water chamber. We connected the Licor to each of the chambers and put approximately 6000 ppm CO2 using breaths into each chamber. We waited 50 minutes and measured the CO2 concentration every second for the duration of the test. 
 
+<img width="500"  alt="Image (2)" src="https://github.com/user-attachments/assets/0c02f57d-94f6-48b5-9c02-e07472b73eb0" />
+
+
+<img width="500" alt="Image (3)" src="https://github.com/user-attachments/assets/1e3a7fcd-d07d-4068-b077-6019cb2243ae" />
+
+
 ## Bucket Results Data
 
 <img width="752" height="452" alt="image" src="https://github.com/user-attachments/assets/dc188e8e-b566-4c14-ba35-7200aa518666" />
