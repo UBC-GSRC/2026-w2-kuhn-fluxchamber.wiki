@@ -25,5 +25,6 @@ We put water in a container and inserted the chambers into the water to seal the
 
 We fit a simple linear model to the data for a quick comparison of the CO2 loss rate. The acrylic chamber's CO2 loss function was y = -0.0519x + 6235.2 while the bucket's was y = -0.0423x + 5704.2. This seems close enough for me to assume there are no major leaks in the gasket or sealing adhesive on the acrylic chamber. 
 
+## Data
 
-
+[Bucket1_and_autobucket1.csv](https://github.com/user-attachments/files/27781193/Bucket1_and_autobucket1.csv)
