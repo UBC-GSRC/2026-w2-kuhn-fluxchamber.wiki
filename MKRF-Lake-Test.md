@@ -10,7 +10,7 @@ Devin, Nikky, and I went to Malcom Knapp Research Forest to do a first field tes
 - 5 minutes in this lake had almost no obvious accumulation of CO2. 
 - Splash guard is necessary for the sensors in the chamber.
 - Minimizing the need for craftsmanship for assembly clearance is ideal for repeatability and consistency across multiple chambers. 
-- There was water in the data logger case and I'm not sure how it got in there... it might have been how I opened the case in too close of proximity to the chamber?
+- There was water in the data logger case... it was because I forgot to tighten the cable glands enough. Another reason why it's important to have the connectors outside the case!
 
 ## Data:
 
