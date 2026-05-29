@@ -4,10 +4,10 @@ Devin, Nikky, and I went to Malcom Knapp Research Forest to do a first field tes
 
 ## TLDR: 
 
-- JST connectors are nice to go to from wire to board, but are not friendly going through cable glands. We need a waterproof bulkhead to carry all the wires. Otherwise, we permanently need to carry the chamber and the data logger together on a short tether.
+- JST connectors are nice to go to from wire to board, but are not friendly going through cable glands. We need a waterproof bulkhead or waterproof connectors that hang out of the boxes. Otherwise, we permanently need to carry the chamber and the data logger together on a short tether. The waterproof JST connectors we have work for all the cables except the solar panel cable. We will likely need fancier Deutsch automotive connectors for those. 
 - We need to test the max length that the I2C connection can reliably function as the current 1m cable is a bit short.
 - The holes in the center of the foam buoys hold water and pour out a significant amount of water when the chamber is removed from the surface.
-- 5 minutes in this lake had almost no accumulation of CO2. 
+- 5 minutes in this lake had almost no obvious accumulation of CO2. 
 - Splash guard is necessary for the sensors in the chamber.
 - Minimizing the need for craftsmanship for assembly clearance is ideal for repeatability and consistency across multiple chambers. 
 
