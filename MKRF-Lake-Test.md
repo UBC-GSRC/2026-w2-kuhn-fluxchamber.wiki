@@ -11,6 +11,8 @@ Devin, Nikky, and I went to Malcom Knapp Research Forest to do a first field tes
 - Splash guard is necessary for the sensors in the chamber.
 - Minimizing the need for craftsmanship for assembly clearance is ideal for repeatability and consistency across multiple chambers. 
 - There was water in the data logger case... it was because I forgot to tighten the cable glands enough. Another reason why it's important to have the connectors outside the case!
+- Having a complete firmware test suite was confidence inspiring to confirm all peripherals were connected and functioning.
+- The small button battery on the RTC died from a few months ago... it might be good to figure out a larger capacity battery for the RTC. 
 
 ## Data:
 
