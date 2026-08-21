@@ -1,0 +1,9 @@
+To test the reliability of the system in constant deployment, we put a full setup chamber on the staff patio of the Museum of Anthropology. The only gated patio that we were allowed to get access to that doesn't have complete public access. In retrospect maybe we could have just asked the Totem field if we could leave it there. And they definitely don't have the view that this staff patio has. 
+
+The system was put out on August 17, 2026 with full battery charged in the lab (roughly 13.4V). The solar charge controller maps this to mean 3 of 4 led's are illuminated. My dream is that this solar panel is enough to run the current firmware indefinitely which is a hard thing to expect to happen without real world testing. 
+
+## August 21, 2026
+
+- Battery Voltage: 13.55V
+- 3 LED's illuminated on charge controller \
+- Notes: Bring a laptop and LoRa sniffer next time to make sure that's working.
