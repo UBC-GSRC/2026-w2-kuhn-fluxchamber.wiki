@@ -7,3 +7,10 @@ The system was put out on August 17, 2026 with full battery charged in the lab (
 - Battery Voltage: 13.55V
 - 3 LED's illuminated on charge controller \
 - Notes: Bring a laptop and LoRa sniffer next time to make sure that's working.
+
+## August 25, 2026
+
+- Battery Voltage: 13.5V
+- Realized I didn't block the holes for the tube ports. We should fill these.
+- It survived the biggest thunderstorm in Vancouver at least in the last 7 years. 
+- Read the data from the SD card and it records every 2 hours for 10 minutes. Readings every 30s in this window. 
