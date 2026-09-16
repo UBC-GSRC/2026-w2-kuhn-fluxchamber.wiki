@@ -19,3 +19,8 @@ The system was put out on August 17, 2026 with full battery charged in the lab (
 
 - Battery Voltage: 13.81V
 - Highest voltage on the battery which is interesting. 
+
+## September 15, 2026
+
+- Battery Voltage: (forgot multimeter) 4 bars on charge controller (highest you can charge in the lab is 3, so this is beyond sufficient)
+- Data seemed good. The fan might be broken, I didn't feel it spinning when restarting the system
