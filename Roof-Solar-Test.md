@@ -24,3 +24,5 @@ The system was put out on August 17, 2026 with full battery charged in the lab (
 
 - Battery Voltage: (forgot multimeter) 4 bars on charge controller (highest you can charge in the lab is 3, so this is beyond sufficient)
 - Data seemed good. The fan might be broken, I didn't feel it spinning when restarting the system
+- Data: [DATALOG_sep-15-26.CSV](https://github.com/user-attachments/files/32296490/DATALOG_sep-15-26.CSV)
+
