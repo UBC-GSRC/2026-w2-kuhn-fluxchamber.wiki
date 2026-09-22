@@ -26,3 +26,8 @@ The system was put out on August 17, 2026 with full battery charged in the lab (
 - Data seemed good. The fan might be broken, I didn't feel it spinning when restarting the system
 - Data: [DATALOG_sep-15-26.CSV](https://github.com/user-attachments/files/32296490/DATALOG_sep-15-26.CSV)
 
+## September 22, 2026
+
+- Battery Voltage: 14.28V. 
+- Replaced the entire data logging case with another one that has a battery voltage monitor soldered on. The datalog was updated in the lab and the actuator turned on when I powered on the system so I think it should be working. 
+- Battery Voltage new: 13.24V. 
