@@ -31,3 +31,9 @@ The system was put out on August 17, 2026 with full battery charged in the lab (
 - Battery Voltage: 14.28V. 
 - Replaced the entire data logging case with another one that has a battery voltage monitor soldered on. The datalog was updated in the lab and the actuator turned on when I powered on the system so I think it should be working. 
 - Battery Voltage new: 13.24V. 
+
+## September 29, 2026
+
+- Battery Voltage: 13.25V
+- The new data logger made measurements every hour instead of two hours which resulted in a lower overall battery. The voltage monitor was working fine. 
+- Weirdly though, the CO2 sensor seemed to go haywire. CO2 readings in multiple tens of thousands and temperature / rh at 327.7. This indicates some error occurring. Possible that there is rain damage. But eventually the sensor snaps out of it and reads reasonable values. I'm going to run the system in the lab to see if it continues to give very odd data.
